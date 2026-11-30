@@ -29,13 +29,13 @@ def network_auditor(**settings):
                 print(f"\033[1;3;41m {service} -> Service Blocked\033[0m")
                 time.sleep(1)
             elif rule == "Allow":
-                print(f"\033[1;3;32m {service} -> Service Allow\033[0m")
+                print(f"\033[1;3;32m {service} -> Service Allowed\033[0m")
                 time.sleep(1)
             else:
                 print(f"\033[1;3;34m {service} Manual Review Required\033[0m")
                 time.sleep(1)
         print("\033[1;96m" + "—" *50 + "\033[0m")
         time.sleep(1)
-    print("\033[1;3;35m AUDIT COMPLATE\033[0m")
+    print("\033[1;3;35m AUDIT COMPLETE\033[0m")
     time.sleep(1)
 network_auditor(firewall={"ssh":"Block","ftp":"Review"},web={"https":"Allow","Dns":"Block"},Database={"mysql":"Block","postgres":"Allow"})
