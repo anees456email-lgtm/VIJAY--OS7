@@ -1,0 +1,35 @@
+# this script does not target any real systems and was created solely for educational purposes.
+import time
+import os
+#os.system("clear")
+print("\033[1;96m" + "—"*50)
+time.sleep(1)
+print("\033[1;96m" + "—"*50)
+time.sleep(1)
+print()
+print("\033[1;3;36m            ===== Random lab  ======  ")
+time.sleep(1)
+print("\033[0m")
+print("\033[1;96m" + "—"*50)
+time.sleep(1)
+print("\033[1;96m" + "—"*50)
+time.sleep(1)
+print("\033[0m")
+print()
+import time
+import random
+def random_generator():
+    number = random.randint(1,1000)
+    print(f"\033[1;3;32m Random Number -> {number}\033[0m")
+    time.sleep(1)
+    print("\033[1;96m" + "—" *30 + "\033[0m")
+    time.sleep(1)
+    result = random.random()
+    print(f"\033[1;3;35m Decimal Number -> {result}\033[0m")
+    time.sleep(1)
+    print("\033[1;96m" + "—" *30 + "\033[0m")
+    time.sleep(1)
+    i = random.randrange(7,700,6)
+    print(f"\033[1;3;34m {i}\033[0m")
+    time.sleep(1)
+random_generator()
