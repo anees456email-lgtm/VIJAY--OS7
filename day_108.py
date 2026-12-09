@@ -23,7 +23,7 @@ dropped = 0
 def ping_checker():
     global delivered,dropped
     for i in range(1,5):
-        print(f"\033[1;3;35m Check: -> {random.randint(1,10)}\033[0m")
+        print(f"\033[1;3;35m Check: -> {i}\033[0m")
         time.sleep(1)
         port = random.randrange(20,101,10)
         if port == 80:

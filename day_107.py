@@ -1,6 +1,7 @@
 # this script does not target any real systems and was created solely for educational purposes.
 import time
 import os
+import random
 #os.system("clear")
 print("\033[1;96m" + "—"*50)
 time.sleep(1)
@@ -16,8 +17,6 @@ print("\033[1;96m" + "—"*50)
 time.sleep(1)
 print("\033[0m")
 print()
-import time
-import random
 def random_generator():
     number = random.randint(1,1000)
     print(f"\033[1;3;32m Random Number -> {number}\033[0m")
