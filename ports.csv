@@ -1,0 +1,4 @@
+port,service,status
+22,SSH,open
+80,HTTP,open
+443,HTTPS,open
